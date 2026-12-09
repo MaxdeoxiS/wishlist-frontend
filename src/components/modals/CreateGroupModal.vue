@@ -4,10 +4,10 @@ import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '../ui/dialog';
 import { FormField, FormItem, FormLabel, FormControl, FormMessage } from '../ui/form';
 import { Input } from '../ui/input';
-import { toTypedSchema } from '@vee-validate/zod';
+import { toTypedSchema } from '@/lib/zodSchema';
 import * as z from 'zod';
 import { ref } from 'vue';
-import { Loader2, Users } from 'lucide-vue-next';
+import { Loader2, Users } from '@lucide/vue';
 
 const props = defineProps<{
     open: boolean;

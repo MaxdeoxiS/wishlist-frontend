@@ -10,7 +10,7 @@ import { computed } from 'vue';
 import { useRoute, useRouter } from 'vue-router'
 import { toast } from 'vue-sonner';
 import { Button } from '@/components/ui/button';
-import { AlertCircle, ArrowLeft } from 'lucide-vue-next';
+import { AlertCircle, ArrowLeft } from '@lucide/vue';
 
 const route = useRoute()
 const router = useRouter()

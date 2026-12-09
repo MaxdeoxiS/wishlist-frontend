@@ -4,7 +4,7 @@ import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '../ui/dialog';
 import { FormField, FormItem, FormLabel, FormControl, FormMessage } from '../ui/form';
 import { Input } from '../ui/input';
-import { toTypedSchema } from '@vee-validate/zod'
+import { toTypedSchema } from '@/lib/zodSchema'
 import * as z from 'zod'
 import { Textarea } from '../ui/textarea';
 import type { CreateWish } from '@/utils/types';
@@ -12,7 +12,7 @@ import { ref } from 'vue';
 import { uploadPicture } from '@/utils/api';
 import { compressImage } from '@/utils/image';
 import { toast } from 'vue-sonner';
-import { Loader2, Plus, Sparkles, UploadCloud, X, Maximize2 } from 'lucide-vue-next'
+import { Loader2, Plus, Sparkles, UploadCloud, X, Maximize2 } from '@lucide/vue'
 import ImageViewerModal from './ImageViewerModal.vue';
 
 const MAX_FILE_SIZE = 5 * 1024 * 1024
@@ -27,9 +27,12 @@ const loading = ref(false)
 const previewViewerOpen = ref(false)
 
 const formSchema = toTypedSchema(z.object({
-    url: z.union([z.undefined(), z.string().trim().url({ message: "URL invalide (doit commencer par http:// ou https://)" })]),
-    name: z.string({ message: "Veuillez saisir un nom" }).min(2, { message: "Nom trop court" }).max(140, { message: "Nom trop long" }),
-    price: z.optional(z.number({ invalid_type_error: "Le prix doit être un nombre" }).min(0).max(99999)),
+    url: z.union([z.undefined(), z.literal(''), z.string().trim().pipe(z.url({ message: "URL invalide (doit commencer par http:// ou https://)" }))]),
+    name: z.string({ error: "Veuillez saisir un nom" }).min(2, { message: "Nom trop court" }).max(140, { message: "Nom trop long" }),
+    price: z.preprocess(
+        (val) => (val === '' || val === null || val === undefined || Number.isNaN(val) ? undefined : typeof val === 'string' ? Number(val) : val),
+        z.number({ error: "Le prix doit être un nombre" }).min(0).max(99999).optional()
+    ),
     comment: z.optional(z.string().max(500, { message: "Description trop longue" })),
 }))
 

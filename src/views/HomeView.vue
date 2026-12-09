@@ -10,7 +10,7 @@ import type { CreateList, CreateGroup, Wishlist, WishlistGroup } from '@/utils/t
 import { useMutation, useQueryClient } from '@tanstack/vue-query';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
-import { Gift, Sparkles, ArrowRight, Users } from 'lucide-vue-next';
+import { Gift, Sparkles, ArrowRight, Users } from '@lucide/vue';
 import { toast } from 'vue-sonner';
 
 const createListModalOpen = ref(false);

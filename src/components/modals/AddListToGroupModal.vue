@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { ref, watch } from 'vue';
 import { useForm } from 'vee-validate';
-import { toTypedSchema } from '@vee-validate/zod';
+import { toTypedSchema } from '@/lib/zodSchema';
 import * as z from 'zod';
 import { Button } from '../ui/button';
 import {
@@ -17,7 +17,7 @@ import { Input } from '../ui/input';
 import { useUserStore } from '@/utils/store';
 import { extractListId } from '@/utils/api';
 import type { CreateList } from '@/utils/types';
-import { Loader2, Link2, PlusCircle } from 'lucide-vue-next';
+import { Loader2, Link2, PlusCircle } from '@lucide/vue';
 
 const props = withDefaults(
     defineProps<{

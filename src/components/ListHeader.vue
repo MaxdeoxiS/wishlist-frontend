@@ -3,7 +3,7 @@ import { Input } from '@/components/ui/input'
 import {
     Search,
     X,
-} from 'lucide-vue-next'
+} from '@lucide/vue'
 import { cn } from '@/lib/utils'
 import Logo from './Logo.vue'
 import Profile from './Profile.vue'

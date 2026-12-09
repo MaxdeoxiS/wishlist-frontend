@@ -16,7 +16,7 @@ import {
     LogOut,
     LogIn,
     UserPlus,
-} from 'lucide-vue-next';
+} from '@lucide/vue';
 import {
     Dialog,
     DialogContent,

@@ -8,7 +8,7 @@ import {
     MessageSquare,
     ChevronRight,
     Maximize2,
-} from 'lucide-vue-next'
+} from '@lucide/vue'
 import { type Wish } from '@/utils/types'
 import { computed, ref } from 'vue';
 import BuyModal from './modals/BuyModal.vue';

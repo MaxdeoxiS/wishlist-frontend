@@ -5,12 +5,12 @@ import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogFooter, DialogTitle, DialogDescription } from '../ui/dialog';
 import { FormField, FormItem, FormLabel, FormControl, FormMessage } from '../ui/form';
 import { Input } from '../ui/input';
-import { toTypedSchema } from '@vee-validate/zod'
+import { toTypedSchema } from '@/lib/zodSchema'
 import * as z from 'zod'
 import { useUserStore } from '@/utils/store';
 import FormDescription from '../ui/form/FormDescription.vue';
 import confetti from 'canvas-confetti';
-import { Gift, HeartHandshake, UserCheck, X } from 'lucide-vue-next';
+import { Gift, HeartHandshake, UserCheck, X } from '@lucide/vue';
 
 const props = defineProps<{
     open: boolean;

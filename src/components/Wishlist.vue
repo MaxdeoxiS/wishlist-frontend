@@ -6,7 +6,7 @@ import ListHeader from './ListHeader.vue';
 import { computed, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import Button from './ui/button/Button.vue';
-import { ChevronDown, Gift, Plus, Search, Share2, Sparkles, UserCheck, Users, Pencil, Loader2, Trash2 } from 'lucide-vue-next';
+import { ChevronDown, Gift, Plus, Search, Share2, Sparkles, UserCheck, Users, Pencil, Loader2, Trash2 } from '@lucide/vue';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogDescription, DialogFooter } from './ui/dialog';
 import { Input } from './ui/input';
 import CreateWishModal from './modals/CreateWishModal.vue';

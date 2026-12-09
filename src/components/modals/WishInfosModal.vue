@@ -2,7 +2,7 @@
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter } from '../ui/dialog';
 import type { Wish } from '@/utils/types';
 import { Button } from '../ui/button';
-import { Gift, ExternalLink, CheckCircle2, MessageSquare, Trash2, Calendar, Maximize2, X } from 'lucide-vue-next';
+import { Gift, ExternalLink, CheckCircle2, MessageSquare, Trash2, Calendar, Maximize2, X } from '@lucide/vue';
 import { computed, ref } from 'vue';
 import ImageViewerModal from './ImageViewerModal.vue';
 

@@ -3,7 +3,7 @@ import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogFooter, DialogDescription, DialogTitle } from '../ui/dialog';
 import { useUserStore } from '@/utils/store';
 import { useQueryClient } from '@tanstack/vue-query';
-import { UserCheck } from 'lucide-vue-next';
+import { UserCheck } from '@lucide/vue';
 
 const props = defineProps<{ open: boolean; onClose: () => void; listOwner: string }>()
 

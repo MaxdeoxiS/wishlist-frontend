@@ -1,6 +1,6 @@
 <script setup lang="ts">
 import { ref, watch, onUnmounted } from 'vue'
-import { X, ZoomIn, ZoomOut, ExternalLink } from 'lucide-vue-next'
+import { X, ZoomIn, ZoomOut, ExternalLink } from '@lucide/vue'
 import { Button } from '@/components/ui/button'
 
 const props = defineProps<{

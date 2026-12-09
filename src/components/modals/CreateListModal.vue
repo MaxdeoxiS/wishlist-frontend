@@ -4,12 +4,12 @@ import { Button } from '../ui/button';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '../ui/dialog';
 import { FormField, FormItem, FormLabel, FormControl, FormMessage } from '../ui/form';
 import { Input } from '../ui/input';
-import { toTypedSchema } from '@vee-validate/zod'
+import { toTypedSchema } from '@/lib/zodSchema'
 import * as z from 'zod'
 import type { CreateList } from '@/utils/types';
 import { useUserStore } from '@/utils/store';
 import { ref } from 'vue';
-import { Loader2, Sparkles } from 'lucide-vue-next';
+import { Loader2, Sparkles } from '@lucide/vue';
 
 const props = defineProps<{ open: boolean; onClose: () => void; create: (data: CreateList) => void | Promise<unknown> }>()
 
